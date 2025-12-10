@@ -32,7 +32,7 @@ my-business-web
 
 ### หน้าแรก (index.html)
 
-![หน้าแรก](images/screenshot-index.png)
+![หน้าแรก](images/Screenshot-index.png)
 
 - แสดงโลโก้และชื่อบริษัท
 - แถบนำทางเชื่อมโยงไปยังหน้าต่างๆ
@@ -42,7 +42,7 @@ my-business-web
 
 ### หน้าเกี่ยวกับ (about.html)
 
-![เกี่ยวกับ](images/screenshot-about.png)
+![เกี่ยวกับ](images/Screenshot-about.png)
 
 - เรื่องราวของบริษัท
 - ทีมผู้ก่อตั้ง พร้อมรูป CEO
@@ -51,7 +51,7 @@ my-business-web
 
 ### หน้าบริการ (services.html)
 
-![บริการ](images/screenshot-services.png)
+![บริการ](images/Screenshot-services.png)
 
 - รายการบริการหลักเป็น list
 - รายละเอียดบริการเป็น section แยกแต่ละหัวข้อ
@@ -60,13 +60,11 @@ my-business-web
 
 ### หน้าติดต่อ (contact.html)
 
-![ติดต่อ](images/screenshot-contact.png)
+![ติดต่อ](images/Screenshot-contact.png)
 
 - ฟอร์มกรอกข้อมูลติดต่อ
 - ที่อยู่บริษัทและแผนที่
 - ลิงก์กลับหน้าแรก
-
-_หมายเหตุ:_ รูปภาพ screenshot ต้องถูกเก็บไว้ในโฟลเดอร์ `images` และลิงก์ใน README.md ต้องสัมพันธ์กับที่เก็บจริง
 
 ---
 
