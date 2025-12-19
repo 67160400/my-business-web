@@ -4,79 +4,189 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Services - Café Amazon</title>
-    <style>
-      body {
-        background-color: #faf3e0;
-      }
-      h1 {
-        font-size: 40px;
-        color: #1c552b;
-      }
-    </style>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <!-- 3.1 รายการบริการ -->
-      <hr />
-      <h1><strong>การบริการของเรา</strong></h1>
-      <h2>3.1 รายการบริการ</h2>
-      <ul>
-        <li><a href="#hot cofee">เมนูกาแฟสด</a></li>
-        <li><a href="#cold cofee">เมนูเครื่องดื่มเย็น และสมูทตี้</a></li>
-        <li><a href="#bakery">เบเกอรี่</a></li>
-        <li><a href="#atmosphere">บรรยากาศร้าน</a></li>
-        <li><a href="#product">สินค้าพรีเมี่ยม</a></li>
+    <nav id="header">
+      <div class="logo">
+        <img src="images/logo2.webp" alt="logo Amazon" />
+        Café Amazon
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="about.html">เกี่ยวกับ</a></li>
+        <li><a href="services.html">บริการ</a></li>
+        <li><a href="contact.html">ติดต่อ</a></li>
       </ul>
-      <hr />
+    </nav>
+    <header id="top">
+      <h1><strong>การบริการของเรา</strong></h1>
     </header>
-    <section>
-      <!--3.2ใช้<section> สําหรับแต่ละบริการ-->
-      <h2>3.2 รายละเอียดบริการ</h2>
-      <section id="hot cofee">
-        <h3>1. เมนูกาแฟสด</h3>
-        <p>
-          ใช้เมล็ดกาแฟคุณภาพคัดสรรจากหลายแหล่งปลูกทั่วโลก
-          ผ่านการคั่วที่ได้มาตรฐานเพื่อให้ได้รสชาติเข้มข้นและหอมละมุน
-        </p>
-      </section>
+    <!-- 3.1 รายการบริการ -->
+    <section id="services">
+      <h2>รายการบริการ</h2>
+      <div class="responsive-grid">
+        <section class="card">
+          <a href="#coffee" class="card-link">
+            <div class="card-image">☕</div>
+            <div class="card-content">
+              <div class="card-title">1. เครื่องดื่ม</div>
+              <div class="card-text">
+                มีหลากหลายเมนู และมีทั้งแบบร้อน, เย็น และปั่น
+              </div>
+            </div>
+          </a>
+        </section>
 
-      <section id="cold cofee">
-        <h3>2. เมนูเครื่องดื่มเย็น และสมูทตี้</h3>
-        <p>
-          เมนูเครื่องดื่มหลากหลาย เช่น ชาเขียวปั่น ชาไทยเย็น สมูทตี้ผลไม้
-          และเมนู Refreshments เพื่อเพิ่มความสดชื่น
-        </p>
-      </section>
+        <section class="card">
+          <a href="#bakery" class="card-link">
+            <div class="card-image">🥐</div>
+            <div class="card-content">
+              <div class="card-title">2. เบเกอรี่</div>
+              <div class="card-text">ขนมปัง ครัวซอง มัฟฟิน แซนวิช พาย</div>
+            </div>
+          </a>
+        </section>
 
-      <section id="bakery">
-        <h3>3. เบเกอรี่</h3>
-        <p>
-          เบเกอรี่อบสดใหม่ทุกวัน เช่น ขนมปัง ครัวซอง มัฟฟิน แซนวิช พาย
-          เพื่อให้รับประทานคู่กับกาแฟได้อย่างลงตัว และก็มีเบเกอรีอบแห้ง เช่น
-          คุกกี้ ป๊อปคอร์น
-        </p>
-      </section>
-
-      <section id="atmosphere">
-        <h3>4. บรรยากาศร้าน</h3>
-        <p>
-          บรรยากาศร้านเน้นความเป็นธรรมชาติ เหมาะสำหรับพักผ่อน ทำงาน
-          หรือพบปะเพื่อนฝูง พร้อมมุมถ่ายรูปสไตล์ Café Amazon
-        </p>
-      </section>
-
-      <section id="product">
-        <h3>5. สินค้าพรีเมี่ยม</h3>
-        <p>
-          จำหน่ายสินค้าแบรนด์ Café Amazon เช่น แก้วน้ำ กระบอกน้ำ เครื่องชงกาแฟ
-          และของสะสมสำหรับแฟนๆ
-        </p>
-      </section>
-      <hr />
+        <section class="card">
+          <a href="#product" class="card-link">
+            <div class="card-image">🎁</div>
+            <div class="card-content">
+              <div class="card-title">3. สินค้าพรีเมี่ยม</div>
+              <div class="card-text">แก้วน้ำ, กระบอกน้ำ, เครื่องชงกาแฟ</div>
+            </div>
+          </a>
+        </section>
+      </div>
     </section>
-    <section>
+
+    <section id="service-details">
+      <!--3.2ใช้<section> สําหรับแต่ละบริการ-->
+      <h2>รายละเอียดบริการ</h2>
+      <br />
+      <section id="coffee">
+        <h3 class="product-green-header">
+          <img
+            src="images/drink.svg"
+            alt="Drink Icon"
+            class="drink-icon"
+          />เครื่องดื่มร้อน
+        </h3>
+        <div class="grid">
+          <div class="product-card">
+            <img src="images/espresso.webp" alt="เอสเปรสโซ" />
+            <h4>espresso</h4>
+            <p></p>
+            <div class="product-types">
+              <div>ร้อน</div>
+              <div>เย็น</div>
+              <div>ปั่น</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="images/capuchino.webp" alt="คาปูชิโน" />
+            <h4>capicino</h4>
+            <p></p>
+            <div class="product-types">
+              <div>ร้อน</div>
+              <div>เย็น</div>
+              <div>ปั่น</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="images/latte.webp" alt="ลาเต้" />
+            <h4>Latte</h4>
+            <p></p>
+            <div class="product-types">
+              <div>ร้อน</div>
+              <div>เย็น</div>
+              <div>ปั่น</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="images/chocolate.webp" alt="ช็อคโกแลต" />
+            <h4>chocolate</h4>
+            <p></p>
+            <div class="product-types">
+              <div>ร้อน</div>
+              <div>เย็น</div>
+              <div>ปั่น</div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img src="images/green-tea-with-milk.webp" alt="ชาเขียว" />
+            <h4>green tea</h4>
+            <p></p>
+            <div class="product-types">
+              <div>ร้อน</div>
+              <div>เย็น</div>
+              <div>ปั่น</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <section id="bakery">
+      <h3 class="product-green-header">
+        <img src="images/bakery.svg" alt="Bakery Icon" class="drink-icon" />
+        เบเกอรี่
+      </h3>
+      <div class="grid">
+        <div class="product-card">
+          <img src="images/ham-cheese-sandwitch.webp" alt="sandwitch" />
+          <h4>sandwitch</h4>
+        </div>
+
+        <div class="product-card">
+          <img src="images/mixed-fruits-muffin.webp" alt="muffin" />
+          <h4>muffin</h4>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="images/croissant-butter-dicut-a4-menu.webp"
+            alt="croissant butter"
+          />
+          <h4>croissant butter</h4>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="images/croissant-hamcheese-dicut-a4-menu.webp"
+            alt="croissant hamcheese"
+          />
+          <h4>croissant hamcheese</h4>
+        </div>
+      </div>
+    </section>
+
+    <section id="product">
+      <h3 class="product-green-header">
+        <img src="images/premium.svg" alt="Product Icon" class="drink-icon" />
+        สินค้าพรีเมี่ยม
+      </h3>
+      <div class="grid">
+        <div class="product-card">
+          <img
+            src="images/cafe-amazon-capsule-coffee-machine.webp"
+            alt="เครื่องชงกาแฟ"
+          />
+          <h4>เครื่องชงกาแฟ</h4>
+        </div>
+
+        <div class="product-card">
+          <img src="images/ordinary-tumbler-peachy.webp" alt="แก้วน้ำ" />
+          <h4>แก้วน้ำ</h4>
+        </div>
+      </div>
+    </section>
+    <section id="packages">
       <!-- 3.3 Table เปรียบเทียบแพ็กเกจ -->
-      <h2>3.3 ตารางเปรียบเทียบแพ็ก</h2>
+      <h2>ตารางเปรียบเทียบแพ็ก</h2>
 
       <table border="1" cellspacing="0" cellpadding="6">
         <thead>
@@ -121,10 +231,22 @@
       </table>
       <hr />
     </section>
-    <a href="index.html">กลับหน้าแรก</a> |
-    <h4>ติดต่อ</h4>
-    <p>บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
-    <p><strong>Tel : </strong> 1365</p>
-    <p>©สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
+
+    <div class="category-selector">
+      <a href="#services" class="category-btn active"> รายการบริการ </a>
+      <a href="#packages" class="category-btn"> แพ็กเกจ </a>
+    </div>
+
+    <a href="#top" class="back-to-top">↑</a>
+
+    <footer id="footer">
+      <a href="index.html">กลับหน้าแรก</a> |
+      <h4>ติดต่อ</h4>
+      <p>บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
+      <p><strong>Tel : </strong> 1365</p>
+      <p>
+        ©สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)
+      </p>
+    </footer>
   </body>
 </html>
