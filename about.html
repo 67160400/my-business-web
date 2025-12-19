@@ -4,21 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>about - Café Amazon</title>
-    <style>
-      body {
-        background-color: #faf3e0;
-      }
-      h1 {
-        font-size: 40px;
-        color: #1c552b;
-      }
-    </style>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <hr />
-      <h1>เกี่ยวกับบริษัท</h1>
-      <!-- 2.1เรื่องราวของบริษัท -->
+    <header id="top"></header>
+    <nav id="header">
+      <div class="logo">
+        <img src="images/logo2.webp" alt="logo Amazon" />
+        Café Amazon
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="about.html">เกี่ยวกับ</a></li>
+        <li><a href="services.html">บริการ</a></li>
+        <li><a href="contact.html">ติดต่อ</a></li>
+      </ul>
+    </nav>
+
+    <h1>เกี่ยวกับบริษัท</h1>
+    <!-- 2.1เรื่องราวของบริษัท -->
+    <br />
+    <section>
       <h2>เรื่องราวของเรา</h2>
       <p>
         คาเฟ่
@@ -37,17 +43,34 @@
         ทั่วประเทศและมุ่งมั่นขยายความสำเร็จจากประเทศไทยไปต่างประเทศ
       </p>
       <hr />
-    </header>
-    <section id="Team">
+      <h3>ข้อมูลเพิ่มเติมเกี่ยวกับจุดเริ่มต้น:</h3>
+      <p>
+        แนวคิด: ต้องการสร้างธุรกิจเสริมในปั๊มน้ำมัน PTT
+        เพื่อเพิ่มรายได้และตอบสนองไลฟ์สไตล์ผู้บริโภค.
+      </p>
+      <p>
+        การก่อตั้ง: ร้านแรกเปิดปี 2545 (ค.ศ. 2002) ที่ปั๊ม PTT
+        สาขาศรีเจริญภัณฑ์.
+      </p>
+      <p>
+        การเติบโต: จากยอดขายวันละ 20 แก้ว สู่การเป็นผู้นำตลาด
+        และขยายสาขาในรูปแบบแฟรนไชส์ตั้งแต่ปี 2555.
+      </p>
+    </section>
+    <section id="Team" class="team-section">
       <!-- 2.2 ทีม (ใช้<figure> สําหรับแต่ละคน) -->
       <h2>ก่อตั้งโดย</h2>
-      <figure>
-        <img src="images/CEO.jpg" alt="CEO" style="width: 50%" />
-      </figure>
-      <p>
-        <strong> อภิสิทธิ์ รุจิเกียรติกำจร </strong>
-        ประธานกรรมการบริษัท ปตท. จำกัด (มหาชน)
-      </p>
+      <div class="container">
+        <div class="team-grid">
+          <figure>
+            <img src="images/CEO.jpg" alt="CEO" style="width: 50%" />
+          </figure>
+          <p>
+            <strong> อภิสิทธิ์ รุจิเกียรติกำจร </strong>
+            ประธานกรรมการบริษัท ปตท. จำกัด (มหาชน)
+          </p>
+        </div>
+      </div>
     </section>
     <hr />
     <section id="Vision">
@@ -61,11 +84,18 @@
         <strong>Vision:</strong> เป็นร้านกาแฟอันดับหนึ่งในใจผู้บริโภคทั่วไทย
       </p>
     </section>
+
+    <a href="#top" class="back-to-top">↑</a>
+
     <!-- 2.4 Link กลับหน้าแรก -->
-    <p><a href="index.html">กลับหน้าแรก</a></p>
-    <h4>ติดต่อ</h4>
-    <p>บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
-    <p><strong>Tel : </strong> 1365</p>
-    <p>©สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
+    <footer id="footer">
+      <p><a href="index.html">กลับหน้าแรก</a></p>
+      <h4>ติดต่อ</h4>
+      <p>บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
+      <p><strong>Tel : </strong> 1365</p>
+      <p>
+        ©สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)
+      </p>
+    </footer>
   </body>
 </html>
