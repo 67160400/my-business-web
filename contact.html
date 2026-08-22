@@ -3,41 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>contact - Café Amazon</title>
-    <style>
-      body {
-        background-color: #faf3e0;
-      }
-      h1 {
-        font-size: 40px;
-        color: #1c552b;
-      }
-      button {
-        background-color: rgb(238, 234, 234);
-        color: rgb(22, 20, 20);
-      }
-    </style>
+    <title>Contact - Café Amazon</title>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <hr />
-    <header>
-      <!-- 4.1 มี Contact Form สําหรับป้อนข้อมูล เช่น ชื่อ, อีเมล, ข้อความติดต่อเป็นต้น -->
+    <!-- HEADER & NAVIGATION -->
+    <header id="top"></header>
+
+    <nav id="header">
+      <div class="logo">
+        <img src="images/logo2.webp" alt="logo Amazon" />
+        Café Amazon
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="about.html">เกี่ยวกับ</a></li>
+        <li><a href="services.html">บริการ</a></li>
+        <li><a href="contact.html">ติดต่อ</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
       <h1>การติดต่อ</h1>
       <p><strong>บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน)</strong></p>
 
       <form action="/register" method="POST">
-        <fieldset style="width: 50%" >
+        <fieldset style="width: 50%">
           <legend>ข้อมูลส่วนตัว</legend>
+
           <label for="fname">ชื่อจริง*:</label>
-          <input type="text" id="fname" name="firstname" placeholder="กรอกชื่อ"required />
+          <input
+            type="text"
+            id="fname"
+            name="firstname"
+            placeholder="กรอกชื่อ"
+            required
+          />
+
           <label for="lname">นามสกุล*:</label>
-          <input type="text" id="lname" name="Lastname" placeholder="กรอกนามสกุล"required />
-          <br />
+          <input
+            type="text"
+            id="lname"
+            name="lastname"
+            placeholder="กรอกนามสกุล"
+            required
+          />
+
           <label for="email">อีเมล*:</label>
-          <input type="email" id="email" name="email" placeholder="กรอกอีเมล"required />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="กรอกอีเมล"
+            required
+          />
+
           <label for="tel">เบอร์*:</label>
-          <input type="tel" id="tel" name="tel" placeholder="กรอกเบอร์ติดต่อ"required />
-          <br />
+          <input
+            type="tel"
+            id="tel"
+            name="tel"
+            placeholder="กรอกเบอร์ติดต่อ"
+            required
+          />
+
           <label for="topic">หัวข้อ*</label>
           <select id="topic" name="topic" required>
             <option value="">-- เลือกหัวข้อ --</option>
@@ -45,56 +75,72 @@
             <option value="complaint">ติชม</option>
             <option value="other">อื่น ๆ</option>
           </select>
-          <br />
 
           <label for="other">ข้อมูลเพิ่มเติม:</label>
-          <br />
-          <textarea name="other" placeholder="กรอกข้อความ" id="other" rows="5" cols="75"></textarea>
+          <textarea
+            name="other"
+            id="other"
+            rows="5"
+            placeholder="กรอกข้อความ"
+          ></textarea>
         </fieldset>
-        <label>
-          <input type="checkbox" name="consent" required />
-          อนุญาตให้ใช้ข้อมูลส่วนบุคคลในการติดต่อกลับ
-        </label>
         <br />
-        <button type="submit">ส่งข้อมูล</button>
-        <button type="reset">ยกเลิก</button>
-      </form>
-     
 
-    </header>
+        <div class="checkbox-container">
+          <input type="checkbox" id="consent" name="consent" required />
+          <label for="consent"
+            >อนุญาตให้ใช้ข้อมูลส่วนบุคคลในการติดต่อกลับ
+          </label>
+        </div>
+
+        <div class="form-buttons">
+          <button type="submit">ส่งข้อมูล</button>
+          <button type="reset">ยกเลิก</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ADDRESS SECTION -->
     <section id="address">
-      <!-- 4.2 ที่อยู่ของบริษัท -->
-       <br>
-       <br>
-       <h2>ที่อยู่ของบริษัทหลัก </h2>
+      <h2>ที่อยู่ของบริษัทหลัก</h2>
       <p>
-        ธุรกิจคาเฟ่อเมซอน 555/2 ศูนย์เอนเนอร์ยี่คอมเพล็กซ์ อาคารบี ชั้นที่ 12 ​
+        ธุรกิจคาเฟ่อเมซอน 555/2 ศูนย์เอนเนอร์ยี่คอมเพล็กซ์ อาคารบี ชั้นที่ 12
       </p>
       <p>ถนนวิภาวดีรังสิต แขวงจตุจักร เขตจตุจักร กรุงเทพฯ 10900</p>
-      <p><strong>เลขประจำตัวผู้เสียภาษี : </strong> 0107561000013​</p>
-      
-      <br>
+      <p><strong>เลขประจำตัวผู้เสียภาษี:</strong> 0107561000013</p>
 
-      <h2>ตัวอย่างตำแหน่งแผนที่ของสาขามหาวิทยาลัยบูรพา:</h2>
+      <h2>ตัวอย่างตำแหน่งแผนที่ของสาขามหาวิทยาลัยบูรพา</h2>
       <p>เนื่องจากมีหลายสาขา</p>
 
-<iframe
-    src="https://www.google.com/maps?q=13.2805024,100.9268306&hl=th&z=17&output=embed"
-    width="100%"
-    >
-  </iframe>
-<p>พิกัดโดยประมาณ: 13.2805, 100.9268</p>
-  <p>ที่อยู่: 169 ถนนลงหาดบางแสน ต.แสนสุข, อ.เมือง จ.ชลบุรี 20131</p>
-  <p>เบอร์โทร : 0655067482 </p>
+      <iframe
+        src="https://www.google.com/maps?q=13.2805024,100.9268306&hl=th&z=17&output=embed"
+        width="100%"
+        height="400"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      >
+      </iframe>
+
+      <p>พิกัดโดยประมาณ: 13.2805, 100.9268</p>
+      <p>ที่อยู่: 169 ถนนลงหาดบางแสน ต.แสนสุข, อ.เมือง จ.ชลบุรี 20131</p>
+      <p>เบอร์โทร: 0655067482</p>
     </section>
-     <hr />
-    </section>
-    <a href="index.html">กลับหน้าแรก</a> 
-    <h4>ติดต่อ</h4>
-      <p>บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)</p>
-      <p><strong>Tel : </strong> 1365</p>
+
+    <hr />
+
+    <a href="#top" class="back-to-top">↑</a>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <a href="index.html">กลับหน้าแรก</a>
+      <h4>ติดต่อ</h4>
+      <p>บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน)</p>
+      <p><strong>Tel:</strong> 1365</p>
       <p>
-        ©สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จํากัด (มหาชน)
-      </p>|
+        © สงวนสิทธิ์ พ.ศ. 2568 บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน)
+      </p>
+    </footer>
   </body>
 </html>
